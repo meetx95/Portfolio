@@ -12,7 +12,9 @@ import {
   Code2,
   Sparkles,
   ExternalLink,
+  FlameIcon,
 } from "lucide-react";
+// import { FaCode } from "react-icons/fa";
 import { profile, skills, projects, education } from "./data";
 import RevealText from "./components/RevealText";
 
@@ -92,9 +94,11 @@ function Navbar() {
           onClick={closeMenu}
           aria-label="Go to home"
         >
-          <span className="brand-mark">M.</span>
+          <span className="brand-mark">
+            <b>{"</>"}</b>
+          </span>
           <span>
-            Meet<span className="brand-dot">_</span>
+            Meet<span className="brand-dot">.</span>
           </span>
         </a>
 
@@ -173,7 +177,7 @@ function Hero() {
             animate="visible"
             variants={fadeUp}
           >
-            HELLO, I'M {profile.name.toUpperCase()} 👋
+            HELLO, I'M {profile.name.toUpperCase()}
           </motion.p>
           <motion.h1
             initial="hidden"
@@ -183,7 +187,7 @@ function Hero() {
           >
             Turning ideas
             <br />
-            into <span className="gradient-text">digital</span>
+            into <span className="gradient-text">Digital</span>
             <br />
             <span className="outline-text">experiences.</span>
           </motion.h1>
@@ -260,7 +264,7 @@ function Hero() {
             <div className="code-lines">
               <p>
                 <span className="code-purple">const</span> developer = {"{"}
-              </p>
+              </p>  
               <p className="indent">
                 <span className="code-blue">name</span>:{" "}
                 <span className="code-green">'{profile.name}'</span>,
@@ -278,14 +282,14 @@ function Hero() {
                 <span className="code-orange">true</span>
               </p>
               <p>{"};"}</p>
-              <p className="code-comment">// always learning...</p>
+              <p className="code-comment">// still learning...</p>
             </div>
             <div className="code-card-footer">
               <span className="status-dot" /> AVAILABLE FOR NEW IDEAS
             </div>
           </div>
           <div className="floating-chip chip-top">
-            <Sparkles size={15} /> Creative mind
+            <Sparkles size={15} /> Create Something
           </div>
           <div className="floating-chip chip-bottom">
             <span className="chip-bracket">{"</>"}</span> Building with code
@@ -295,7 +299,7 @@ function Hero() {
             <br />
             IT
             <br />
-            <b>MATTER.</b>
+            <b>MATTER</b>
           </div>
         </motion.div>
       </div>
@@ -331,7 +335,7 @@ function About() {
         >
           <RevealText>
             <p className="big-copy">
-              I enjoy creating things for the web — from thoughtful interfaces
+              I enjoy creating things for the web from thoughtful interfaces
               to practical applications.
             </p>
           </RevealText>
