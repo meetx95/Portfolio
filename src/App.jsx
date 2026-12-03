@@ -14,7 +14,6 @@ import {
   ExternalLink,
   FlameIcon,
 } from "lucide-react";
-// import { FaCode } from "react-icons/fa";
 import { profile, skills, projects, education } from "./data";
 import RevealText from "./components/RevealText";
 
@@ -638,10 +637,9 @@ function Footer() {
       <a className="brand" href="#home">
         <span className="brand-mark">M.</span>
         <span>
-          meet<span className="brand-dot">_</span>
+          meet<span className="brand-dot">.</span>
         </span>
       </a>
-      <span>DESIGNED & BUILT WITH CURIOSITY.</span>
       <a href="#home" className="back-top">
         BACK TO TOP <ArrowUpRight size={14} />
       </a>
