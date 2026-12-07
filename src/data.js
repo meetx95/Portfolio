@@ -32,7 +32,7 @@ export const projects = [
     description:
       "A music streaming interface concept with song browsing, album views, playback controls, and a Node.js/MongoDB backend.",
     tags: ["React", "Node.js", "MongoDB"],
-    github: "https://github.com/meetx95/spotify-clone",
+    github: "https://github.com/meetx95/Final_react_project",
     demo: "",
     accent: "green",
   },
@@ -43,7 +43,7 @@ export const projects = [
     description:
       "A library-style application for discovering novels, reading chapters, saving favourites, and tracking reading activity.",
     tags: ["PHP", "MySQL", "JavaScript"],
-    github: "https://github.com/meetx95/NovelStore_project",  
+    github: "https://github.com/meetx95/NovelStore_project",
     demo: "",
     accent: "orange",
   },
@@ -54,7 +54,7 @@ export const projects = [
     description:
       "A responsive personal website to present my skills, selected work, learning journey, and contact information.",
     tags: ["React", "CSS", "Framer Motion"],
-    github: "https://github.com/meetx95/portfolio",
+    github: "https://github.com/meetx95/Portfolio",
     demo: "",
     accent: "pink",
   },
@@ -65,12 +65,14 @@ export const education = [
     period: "Currently studying",
     title: "Bachelor of Computer Applications (BCA)",
     place: "Collage of applied Science, Gujarat University",
-    detail: "Learning computer science fundamentals, programming, databases, and application development.",
+    detail:
+      "Learning computer science fundamentals, programming, databases, and application development.",
   },
   {
     period: "Additional learning",
     title: "Web Development Course",
     place: "Online",
-    detail: "Practising frontend development and full-stack web technologies through hands-on projects.",
+    detail:
+      "Practising frontend development and full-stack web technologies through hands-on projects.",
   },
 ];
