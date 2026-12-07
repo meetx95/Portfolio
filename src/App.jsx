@@ -263,7 +263,7 @@ function Hero() {
             <div className="code-lines">
               <p>
                 <span className="code-purple">const</span> developer = {"{"}
-              </p>  
+              </p>
               <p className="indent">
                 <span className="code-blue">name</span>:{" "}
                 <span className="code-green">'{profile.name}'</span>,
@@ -334,8 +334,8 @@ function About() {
         >
           <RevealText>
             <p className="big-copy">
-              I enjoy creating things for the web from thoughtful interfaces
-              to practical applications.
+              I enjoy creating things for the web from thoughtful interfaces to
+              practical applications.
             </p>
           </RevealText>
           <RevealText delay={0.12}>
@@ -450,6 +450,7 @@ function Projects() {
               </div>
               <span className="project-visual-caption">PERSONAL PROJECT</span>
             </div>
+
             <div className="project-info">
               <span className="project-category">{project.category}</span>
               <RevealText>
@@ -644,7 +645,7 @@ function Footer() {
         BACK TO TOP <ArrowUpRight size={14} />
       </a>
       <span className="copyright">
-        © {new Date().getFullYear()} {profile.name}
+        ©{new Date().getFullYear()} {profile.name}
       </span>
     </footer>
   );

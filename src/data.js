@@ -34,7 +34,7 @@ export const projects = [
     tags: ["React", "Node.js", "MongoDB"],
     github: "https://github.com/meetx95/spotify-clone",
     demo: "",
-    accent: "violet",
+    accent: "green",
   },
   {
     number: "02",
@@ -43,7 +43,7 @@ export const projects = [
     description:
       "A library-style application for discovering novels, reading chapters, saving favourites, and tracking reading activity.",
     tags: ["PHP", "MySQL", "JavaScript"],
-    github: "https://github.com/meetx95/novel-library",
+    github: "https://github.com/meetx95/NovelStore_project",  
     demo: "",
     accent: "orange",
   },
